@@ -34,6 +34,7 @@ export default function TabNavigator() {
                 : "location-outline";
 
           return (
+            
             <Ionicons
               name={iconName}
               size={size}
