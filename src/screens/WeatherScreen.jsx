@@ -13,7 +13,7 @@ import {
   ScrollView,
 } from "react-native";
 
-import { getCurrentWeather } from "../services/WeatherApi";
+import { getCurrentWeather } from "../s1ervices/WeatherApi";
 import { getCities, addCity } from "../services/CityStorage";
 
 export default function WeatherScreen({ navigation, route }) {
@@ -83,7 +83,7 @@ export default function WeatherScreen({ navigation, route }) {
       );
 
       if (alreadySaved) {
-        setIsSaved(true);
+        setIsSaved(true)
 
         Alert.alert(
           "Already Added",
