@@ -83,7 +83,7 @@ export default function WeatherScreen({ navigation, route }) {
       );
 
       if (alreadySaved) {
-        setIsSaved(true)
+        setIsSaved(true);
 
         Alert.alert(
           "Already Added",
