@@ -82,7 +82,7 @@ export default function WeatherScreen({ navigation, route }) {
           item.toLowerCase() === weather.name.toLowerCase()
       );
 
-      if (alreadySaved) {
+      if (alreadySaved) {;
         setIsSaved(true);
 
         Alert.alert(
