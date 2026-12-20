@@ -29,7 +29,7 @@ export default function WeatherScreen({ navigation, route }) {
       return;
     }
 
-    Keyboard.dismiss()
+    Keyboard.dismiss();
     setLoading(true);
 
     try {
