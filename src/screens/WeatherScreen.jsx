@@ -29,7 +29,7 @@ export default function WeatherScreen({ navigation, route }) {
       return;
     }
 
-    Keyboard.dismiss();
+    Keyboard.dismiss()
     setLoading(true);
 
     try {
@@ -39,7 +39,7 @@ export default function WeatherScreen({ navigation, route }) {
         throw new Error("City not found");
       }
 
-      setWeather(data);
+      setWeather(data)
       setCity(data.name);
 
       const savedCities = await getCities();
