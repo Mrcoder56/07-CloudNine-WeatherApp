@@ -40,7 +40,7 @@ export default function WeatherScreen({ navigation, route }) {
       }
 
       setWeather(data);
-      setCity(data.name);
+      setCity(data.name)
 
 
       const savedCities = await getCities();
